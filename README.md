@@ -139,7 +139,7 @@ simulated day; scores are not calibrated probabilities; real deployment needs re
 data, sensor validation, recalibration and expert testing.
 
 ## License
-MIT – synthetic data only, no personal data.
+MIT – synthetic data only, never any personal data.
 
 ## Build By "The Bug Dealers"
 Nischay
